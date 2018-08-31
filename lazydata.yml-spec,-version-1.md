@@ -1,4 +1,11 @@
-# Lazydata file format for the `lazydata.yml` file - version 1
+# `lazydata.yml` spec - version 1
+
+## Version declaration
+
+Needs to be:
+```
+version: 1
+```
 
 ## Remote backend
 
