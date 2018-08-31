@@ -3,7 +3,7 @@
 ## Backend
 
 Example
-```
+```yaml
 backend: s3://mybucket/lazydata
 ```
 
@@ -13,12 +13,13 @@ Specifies the location of the bucket and location within that backend which is t
 ## Files
 
 Example 
-```
+```yaml
 files:
   - path: data/my_big_table.csv
     hash: 2C94697198875B6E...
     usage: 
        - my_script.py
+       - my_script2.py
 ```
 
 `files`:
@@ -31,5 +32,5 @@ A local path, relative to the `lazydata.yml` base directory
 SHA256 hash of the file. 
 
 `usage`:
-A list of files where the `lazydata.use()` function has been used. 
+A list of files where the `lazydata.use()` function has been used. As a special case, a single value e.g. `usage: myscript.py` is also accepted. 
  
