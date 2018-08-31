@@ -1,14 +1,14 @@
 # Lazydata file format for the `lazydata.yml` file - version 1
 
-## Backend
+## Remote backend
 
 Example
 ```yaml
-backend: s3://mybucket/lazydata
+remote: s3://mybucket/lazydata
 ```
 
-`backend`:
-Specifies the location of the bucket and location within that backend which is the root for lazydata. 
+`remote`:
+Specifies the location of the remote backend. Currently supported are S3 buckets and location within that backend which is the root for lazydata. 
 
 ## Files
 
