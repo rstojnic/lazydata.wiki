@@ -3,7 +3,7 @@
 ## Version declaration
 
 Needs to be:
-```
+```yaml
 version: 1
 ```
 
