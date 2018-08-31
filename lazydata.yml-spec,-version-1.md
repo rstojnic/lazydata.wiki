@@ -1,4 +1,4 @@
-# `lazydata.yml` spec - version 1
+# `lazydata.yml` spec, version 1
 
 ## Version declaration
 
