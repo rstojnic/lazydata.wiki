@@ -8,4 +8,15 @@ This property needs to be present
 version: 1
 ```
 
-No other fields exist at the moment, but might be added in the future. 
+## Cloud credentials
+
+Store the cloud credentials for the different providers. 
+
+```yaml
+credentials:
+  - aws:
+    - public_key: ABC...
+    - private_key: ABC...
+```
+
+Currently only AWS credentials are supported, but others will be added soon. E.g. private key location for a specific host. 
